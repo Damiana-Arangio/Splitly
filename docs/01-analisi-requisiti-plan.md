@@ -128,4 +128,4 @@ I requisiti sono sufficientemente chiari per definire il funzionamento di base.
 
 ---
 
-Una volta chiariti questi aspetti, ho confermato i requisiti e sono passata alla [progettazione generale](02-progettazione-generale-plan.md).
+Una volta chiariti questi aspetti, ho confermato i requisiti e sono passata alla progettazione generale, iniziando dalla [progettazione UI e prototipazione](02a-progettazione-ui-e-prototipazione.md).
