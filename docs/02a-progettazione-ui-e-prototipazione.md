@@ -5,7 +5,7 @@ Dopo aver definito i [requisiti di Splitly](01-analisi-requisiti-plan.md), ho ut
 
 Ho scelto di procedere in modo incrementale, partendo da una schermata statica e introducendo progressivamente le interazioni principali.
 
-**🔗 [Clicca qui per provare il prototipo interattivo di Splitly](https://stitch.google.com/preview/3921419370842371541?node-id=d11161f28b1241e59d05ca7b2c4482f6)**
+**🔗 [Clicca qui per provare il prototipo interattivo di Splitly](https://stitch.google.com/preview/3921419370842371541?node-id=d0a53babbbeb455999c3a904da8101fc)**
 
 Di seguito documento le principali fasi che mi hanno portata alla realizzazione del prototipo, dalla progettazione dell'interfaccia iniziale all'introduzione progressiva delle interazioni.
 
