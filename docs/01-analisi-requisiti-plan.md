@@ -125,6 +125,7 @@ I requisiti sono sufficientemente chiari per definire il funzionamento di base.
 | **Resto individuale** | Se una persona ha versato più della propria quota, l'app mostra il resto che le spetta, calcolato rispetto alla quota arrotondata. |
 | **Arrotondamento** | Se il conto non è divisibile esattamente, la quota di tutti viene arrotondata per eccesso al centesimo, avvisando gli utenti. |
 | **Centesimi in eccesso** | Alla fine, l'app mostra l'eccedenza complessiva generata dall'arrotondamento, lasciando agli utenti la decisione su come gestirla. |
+| **Numero minimo di partecipanti** | Devono essere presenti almeno due partecipanti. La rimozione di un partecipante è consentita soltanto quando il numero dei partecipanti è superiore a due. |
 
 ---
 
