@@ -1,11 +1,12 @@
-
 # Splitly 💸
 
 Splitly è una web app responsive con approccio mobile-first, pensata per dividere un conto tra amici in parti uguali, tenendo conto degli importi versati da ciascun partecipante.
 
-Il progetto nasce come **esperimento di AI-Assisted Development**, con l'obiettivo di esplorare come utilizzare gli strumenti di intelligenza artificiale nelle diverse fasi dello sviluppo di un'applicazione.
+Il progetto nasce come **esperimento di AI-Assisted Development**.
 
 ## Obiettivo dell'esperimento
+
+L'obiettivo è esplorare l'utilizzo degli strumenti di intelligenza artificiale durante l'intero ciclo di sviluppo di un'applicazione, dall'analisi dei requisiti alla realizzazione e valutazione del prototipo, fino all'implementazione e al testing dell'applicazione.
 
 Ho scelto di realizzare un'applicazione volutamente semplice per concentrarmi soprattutto sul processo di sviluppo e allenarmi a utilizzare gli strumenti AI in modo consapevole ed efficace.
 
@@ -49,9 +50,10 @@ Il processo di sviluppo viene documentato progressivamente nella cartella [`docs
 ### 02 – Progettazione generale
 
 - [02a – Progettazione UI e prototipazione con Google Stitch](docs/02a-progettazione-ui-e-prototipazione.md)
+- [02b – Valutazione personale dell'usabilità](docs/02b-valutazione-personale-usabilita.md)
 
 Le fasi successive verranno aggiunte alla documentazione man mano che saranno completate.
 
 ## Stato del progetto
 
-🚧 **In fase di progettazione e valutazione**
+🚧 **In fase di progettazione**
