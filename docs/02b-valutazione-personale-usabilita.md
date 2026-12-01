@@ -46,6 +46,13 @@ In particolare, ho riscontrato che inserendo `abc` come importo versato, il prot
 
 **Nota:** non considero un errore la possibilità di inserire numeri nel campo "Nome" perché preferisco lasciare agli utenti la libertà di utilizzare anche soprannomi o identificativi numerici.
 
+### 1.4 – Calcolo consentito con un solo partecipante
+
+**Problema rilevato:** il prototipo permette di ridurre il numero di partecipanti a uno e di eseguire comunque il calcolo. Sebbene il risultato sia matematicamente corretto, questo comportamento non è coerente con lo scopo dell'applicazione, pensata per dividere un conto tra più persone.
+
+| Evidenza visiva | Euristica violata e motivazione |
+|---|---|
+| <img src="design/usabilita/02b-numero-minimo-partecipanti.png" alt="Calcolo consentito in presenza di un solo partecipante" width="220"> | **5 – Prevenzione degli errori**<br>Il sistema non impedisce all'utente di ridurre il numero di partecipanti al di sotto del minimo necessario per effettuare una divisione del conto. |
 ---
 
 Terminata la valutazione personale dell'usabilità, sono passata alla [valutazione assistita da OpenCode](02c-valutazione-usabilita-ai.md), con l'obiettivo di confrontare le mie osservazioni con quelle dell'AI e individuare eventuali ulteriori criticità prima di perfezionare il prototipo.
